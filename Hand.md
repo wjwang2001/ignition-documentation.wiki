@@ -1,3 +1,8 @@
+Each Hand object consists of
+- self.numPlayers = 0
+- self.seatToHoleCards = {}
+- 4 Street objects
+
 6
 {'UTG+2': ('9s', '9d'), 'Dealer': ('4s', '5c'), 'Small Blind': ('7c', 'As'), 'Big Blind': ('3h', '5h'), 'UTG': ('7d', 'Kd'), 'UTG+1': ('Ts', 'Kh')}
 board
