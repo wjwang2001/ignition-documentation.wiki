@@ -1,3 +1,5 @@
+To add: stack sizes, blind sizes, pot size at end of each street
+
 Each Hand consists of
 - an int numPlayers 
 - a dictionary seatToHoleCards from position to hole cards
