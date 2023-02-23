@@ -1,9 +1,9 @@
 To add: stack sizes
 
 Each HandData consists of
-- two floats sb, bb corresponding to the size of the blinds
-- an int numPlayers indicating how many players were dealt cards
-- a dictionary seatToHoleCards from position to hole cards
+- two floats **sb**, **bb** corresponding to the size of the blinds
+- an int **numPlayers** indicating how many players were dealt cards
+- a dictionary **seatToHoleCards** from position to hole cards
 - 4 Streets corresponding to preflop, flop, turn, and river
 
 Each Street consists of
@@ -12,6 +12,7 @@ Each Street consists of
 - an array position
 - an array action
 - an array sizing
+- a float pot
 
 Here is an example HandData:
 - 0.02 0.05
