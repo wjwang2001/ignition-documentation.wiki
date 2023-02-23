@@ -1,9 +1,9 @@
 To add: stack sizes
 
 Each HandData consists of
-- two floats **sb**, **bb** corresponding to the size of the blinds
-- an int **numPlayers** indicating how many players were dealt cards
-- a dictionary **seatToHoleCards** from position to hole cards
+- two floats _sb_, _bb_ corresponding to the size of the blinds
+- an int _numPlayers_ indicating how many players were dealt cards
+- a dictionary _seatToHoleCards_ from position to hole cards
 - 4 Streets corresponding to preflop, flop, turn, and river
 
 Each Street consists of
