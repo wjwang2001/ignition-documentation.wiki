@@ -1,5 +1,3 @@
-To add: stack sizes
-
 Each HandData consists of
 - two floats _sb_, _bb_ corresponding to the size of the blinds
 - an int _numPlayers_ indicating how many players were dealt cards
