@@ -13,6 +13,7 @@
 
 
 ### Blind vs Blind
+[video](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&index=3&ab_channel=AlvinTeachesPoker)
 
 As the Big blind, GTO 3bets very polarized. The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&index=4&ab_channel=AlvinTeachesPoker) from the SB are:
 - steal a lot from SB
