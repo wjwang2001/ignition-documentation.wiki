@@ -30,6 +30,12 @@ Postflop: Raise/Fold/ 300
 Postflop: Raise/Raise/ 89
 Postflop: Raise/All-in/ 1
 
+0.29 to 0.43:
+Postflop: Raise/ 240
+Postflop: Raise/Call/ 136
+Postflop: Raise/Fold/ 72
+Postflop: Raise/Raise/ 31
+Postflop: Raise/All-in/ 1
 
 0.43 to 0.57:
 Postflop: Raise/ 373
@@ -37,13 +43,25 @@ Postflop: Raise/Call/ 206
 Postflop: Raise/Fold/ 138
 Postflop: Raise/Raise/ 29
 
-0.57 to 0.73:
-Postflop: Raise/ 57
-Postflop: Raise/Call/ 29
-Postflop: Raise/Fold/ 23
-Postflop: Raise/Raise/ 5
+0.57 to 0.71:
+Postflop: Raise/ 51
+Postflop: Raise/Call/ 28
+Postflop: Raise/Fold/ 20
+Postflop: Raise/Raise/ 3
 
-Postflop: Raise/ 74
-Postflop: Raise/Call/ 31
-Postflop: Raise/Fold/ 30
-Postflop: Raise/Raise/ 13
+0.71 to 0.86:
+Postflop: Raise/ 84
+Postflop: Raise/Call/ 35
+Postflop: Raise/Fold/ 34
+Postflop: Raise/Raise/ 15
+
+0.86 to 1.14:
+Postflop: Raise/ 41
+Postflop: Raise/Call/ 15
+Postflop: Raise/Fold/ 24
+Postflop: Raise/Raise/ 2
+
+1.14+:
+Postflop: Raise/ 6
+Postflop: Raise/Fold/ 5
+Postflop: Raise/Call/ 1
