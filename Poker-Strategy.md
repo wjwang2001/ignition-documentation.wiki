@@ -18,3 +18,14 @@ As the Big blind, GTO 3bets very polarized. The population doesn't do this so th
 - steal a lot from SB
 - overfold to 3Bet
 - postflop: start with a lot more checks
+
+Postflop:  1546
+Postflop: Check/ 707
+Postflop: Raise/ 833
+Postflop: All-in/ 6
+
+Postflop: Raise/ 833
+Postflop: Raise/Call/ 443
+Postflop: Raise/Fold/ 300
+Postflop: Raise/Raise/ 89
+Postflop: Raise/All-in/ 1
