@@ -6,18 +6,21 @@
 | [Alvin](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | | 
 
-##### Sample Ranges
+## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
 | --- | --- | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
 
-### Blind vs Blind
-[video](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s)
-<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="200">
-<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="200">
+## Blind vs Blind
+The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s).
 
-As the Big blind, GTO 3bets very polarized. The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s) from the SB are:
+| GTOWizard | Sample Range | 
+| --- | --- |
+| 19% | 22% |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="200"> |
+
+The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s) from the SB are:
 - steal a lot from SB
 - overfold to 3Bet
 - postflop: start with a lot more checks
