@@ -3,7 +3,7 @@
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
-| [Alvin](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&index=1&t=981s&ab_channel=AlvinTeachesPoker) | 19% | 24% | 28% | 54% | 50% | 
+| [Alvin](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | | 
 
 ##### Sample Ranges
@@ -13,11 +13,11 @@
 
 
 ### Blind vs Blind
-[video](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&index=3&ab_channel=AlvinTeachesPoker)
+[video](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s)
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="200">
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="200">
 
-As the Big blind, GTO 3bets very polarized. The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&index=4&ab_channel=AlvinTeachesPoker) from the SB are:
+As the Big blind, GTO 3bets very polarized. The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s) from the SB are:
 - steal a lot from SB
 - overfold to 3Bet
 - postflop: start with a lot more checks
