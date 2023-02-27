@@ -9,7 +9,7 @@
 ##### Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
 | --- | --- | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="150"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="150"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="150"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="150"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> |
 
 
 ### Blind vs Blind
