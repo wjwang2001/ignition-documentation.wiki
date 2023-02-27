@@ -28,7 +28,7 @@ However, the population 3betting range is merged, so as a response from the SB, 
 
 Since our range is much wider than the BB in addition to being OOP, we should frequently check instead of CBet the flop. However, assuming that the population is unaware and won't adjust to our wider range, CBetting can still be an auto-profit line. 
 
-Here is the action distribution over the 1546 SB vs BB SRP hands in our sample data: 
+Here is the action distribution over the 1546 SB vs BB SRP hands in our sample data (as of 02/27/23): 
 - Check (707)
 - CBet (833)
 - All-in (6)
