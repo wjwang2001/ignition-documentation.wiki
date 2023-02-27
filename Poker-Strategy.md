@@ -33,7 +33,7 @@ Here is the action distribution over the 1546 SB vs BB SRP hands in our sample d
 - CBet (833)
 - All-in (6)
 
-Here is the size distribution over the 833 CBets:
+Here is the sizing distribution over the 833 CBets:
 | Size Interval | Primary Size | Fold | Call | Raise | All-in | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | All |  | 300 (~36%) | 443 | 89 | 1 | 833 |
@@ -44,3 +44,5 @@ Here is the size distribution over the 833 CBets:
 | (5/7, 6/7) | 3/4 Pot | 34 (~40%) | 35 | 15 | 0 | 84 |
 | (6/7, 8/7) |     Pot | 24 (~58.5%) | 15 | 2 | 0 | 41 |
 | (8/7,    ) | Overbet | 5 (~83%) | 1 | 0 | 0 | 6 |
+
+From the table above, betting 1/3 pot, 1/2 pot, and 3/4 pot seem to be auto-profits. It seems that for bet sizes ranging from 1/2 to 3/4 that the population's BB calling range is relatively static to the point that 2/3 pot and 3/4 pot are not auto-profits. 
