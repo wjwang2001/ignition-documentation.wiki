@@ -21,16 +21,19 @@ The sample range consists of 22.32% of hands.
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
 
-The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s) from the SB are:
-- steal a lot from SB
-- overfold to 3Bet
-- postflop: start with a lot more checks
+However, the population 3betting range is merged, so as a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
+- steal more from the SB
+- overfold to BB 3bet
+- start with more checking postflop
 
-Postflop:  1546
-Postflop: Check/ 707
-Postflop: Raise/ 833
-Postflop: All-in/ 6
+Since our range is much wider than the BB in addition to being OOP, we should frequently check instead of CBet the flop. However, assuming that the population is unaware and won't adjust to our wider range, CBetting can still be an auto-profit line. 
 
+Here is the action distribution over the 1546 SB vs BB SRP hands in our sample data: 
+- Check (707)
+- CBet (833)
+- All-in (6)
+
+Here is the size distribution over the 833 CBets:
 | Size Interval | Primary Size | Fold | Call | Raise | All-in | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | All |  | 300 (~36%) | 443 | 89 | 1 | 833 |
