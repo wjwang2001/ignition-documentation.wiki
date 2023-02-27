@@ -13,11 +13,12 @@
 
 
 ## Blind vs Blind
-The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s).
+The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
+
+The sample range consists of 22.32% of hands. 
 
 | GTOWizard | Sample Range | 
 | --- | --- |
-| 19% | 22% |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
 
 The population doesn't do this so the [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s) from the SB are:
