@@ -13,3 +13,8 @@
 
 
 ### Blind vs Blind
+
+As the Big blind, GTO 3bets very polarized. The population doesn't do this so the exploits from the SB are:
+- steal a lot from SB
+- overfold to 3Bet
+- postflop: start with a lot more checks
