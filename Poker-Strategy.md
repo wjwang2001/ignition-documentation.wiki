@@ -29,3 +29,21 @@ Postflop: Raise/Call/ 443
 Postflop: Raise/Fold/ 300
 Postflop: Raise/Raise/ 89
 Postflop: Raise/All-in/ 1
+
+
+0.43 to 0.57:
+Postflop: Raise/ 373
+Postflop: Raise/Call/ 206
+Postflop: Raise/Fold/ 138
+Postflop: Raise/Raise/ 29
+
+0.57 to 0.73:
+Postflop: Raise/ 57
+Postflop: Raise/Call/ 29
+Postflop: Raise/Fold/ 23
+Postflop: Raise/Raise/ 5
+
+Postflop: Raise/ 74
+Postflop: Raise/Call/ 31
+Postflop: Raise/Fold/ 30
+Postflop: Raise/Raise/ 13
