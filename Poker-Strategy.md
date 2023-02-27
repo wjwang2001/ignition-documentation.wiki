@@ -24,42 +24,14 @@ Postflop: Check/ 707
 Postflop: Raise/ 833
 Postflop: All-in/ 6
 
-Postflop: Raise/ 833
-Postflop: Raise/Call/ 443
-Postflop: Raise/Fold/ 300
-Postflop: Raise/Raise/ 89
-Postflop: Raise/All-in/ 1
-
-0.29 to 0.43:
-Postflop: Raise/ 240
-Postflop: Raise/Call/ 136
-Postflop: Raise/Fold/ 72
-Postflop: Raise/Raise/ 31
-Postflop: Raise/All-in/ 1
-
-0.43 to 0.57:
-Postflop: Raise/ 373
-Postflop: Raise/Call/ 206
-Postflop: Raise/Fold/ 138
-Postflop: Raise/Raise/ 29
-
-0.57 to 0.71:
-Postflop: Raise/ 51
-Postflop: Raise/Call/ 28
-Postflop: Raise/Fold/ 20
-Postflop: Raise/Raise/ 3
-
-0.71 to 0.86:
-Postflop: Raise/ 84
-Postflop: Raise/Call/ 35
-Postflop: Raise/Fold/ 34
-Postflop: Raise/Raise/ 15
-
-0.86 to 1.14:
-Postflop: Raise/ 41
-Postflop: Raise/Call/ 15
-Postflop: Raise/Fold/ 24
-Postflop: Raise/Raise/ 2
+| BB Action | Total | Fold | Call | Raise | All-in |  
+| --- | --- | --- | --- | --- | --- |
+| All Sizings | 833 | 300 | 443 |  |  |
+| 2/7 to 3/7 | 240 | 72 | 136 | 31 | 1 |
+| 3/7 to 4/7 | 373 | 138 | 206 | 29 | 0 |
+| 4/7 to 5/7 | 51 | 20 | 28 | 3 | 0 |
+| 5/7 to 6/7 | 84 | 34 | 35 | 15 | 0 |
+| 6/7 to 8/7 | 41 | 24 | 15 | 2 | 0 |
 
 1.14+:
 Postflop: Raise/ 6
