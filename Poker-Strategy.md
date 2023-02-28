@@ -15,6 +15,15 @@
 
 
 # 3Betting OOP
+The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
+
+| GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- | --- |
+| SB 3Bet| 7.3% | 8.7% | 11.1% | 15.1% |
+| BB 3Bet | % | % | % | % |
+| BB Call | % | % | % | % |
+
+
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
