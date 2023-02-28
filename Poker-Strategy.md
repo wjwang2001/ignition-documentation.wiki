@@ -18,7 +18,7 @@
 The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
 
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | SB 3Bet| 7.3% | 8.7% | 11.1% | 15.1% |
 | BB 3Bet | % | % | % | % |
 | BB Call | % | % | % | % |
