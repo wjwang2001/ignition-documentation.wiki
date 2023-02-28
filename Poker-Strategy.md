@@ -23,6 +23,9 @@ The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suite
 | BB 3Bet | % | % | % | % |
 | BB Call | % | % | % | % |
 
+Given that the open is usually 3x instead of 2.5x however means that we might get to overfold and open tighter but i'm not super sure, since if we have a skill edge over our opponents postflop, it incentives us to open wider . 
+
+It's also worth checking the fold frequencies as the population likely folds less which means we have less fold equity so maybe 3betting light is more suspicious.
 
 
 # Blind vs Blind
