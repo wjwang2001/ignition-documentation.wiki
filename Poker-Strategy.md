@@ -27,6 +27,7 @@ Given that the open is usually 3x instead of 2.5x however means that we might ge
 
 It's also worth checking the fold frequencies as the population likely folds less which means we have less fold equity so maybe 3betting light is more suspicious.
 
+Sample range of 8.3/8.9/11.16/13.12
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
