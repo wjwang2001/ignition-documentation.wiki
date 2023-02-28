@@ -14,7 +14,9 @@
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
 
-## Blind vs Blind
+# 3Betting OOP
+
+# Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
 
 The sample range consists of 22.32% of hands. 
