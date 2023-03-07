@@ -29,6 +29,8 @@ It's also worth checking the fold frequencies as the population likely folds les
 
 Sample range of 8.3/8.9/11.16/13.12
 
+<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200">
+
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
 
