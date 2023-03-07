@@ -4,6 +4,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
 | Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
+| Forum (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 | [AlvinTeachesPoker](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | | 
@@ -30,6 +31,14 @@ It's also worth checking the fold frequencies as the population likely folds les
 Sample range of 8.3/8.9/11.16/13.12
 
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200">
+
+
+# 3Betting IP
+| GTO (vs 2.5x Open) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
+
+
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
