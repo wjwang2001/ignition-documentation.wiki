@@ -20,8 +20,8 @@ The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suite
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | SB 3Bet| 7.3% | 8.7% | 11.1% | 15.1% |
-| BB 3Bet | % | % | % | % |
-| BB Call | % | % | % | % |
+| BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
+| BB Call | 18.3% | 19.4% | 21.2% | 24.1% |
 
 Given that the open is usually 3x instead of 2.5x however means that we might get to overfold and open tighter but i'm not super sure, since if we have a skill edge over our opponents postflop, it incentives us to open wider . 
 
