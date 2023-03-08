@@ -1,4 +1,4 @@
-#SRP
+# SRP
 ## IP vs Blinds
 | Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- |
@@ -27,3 +27,5 @@ Turn sizing between 8/7 and 11/7 (i.e. overbet)
 | --- | --- | --- | --- | --- | --- |
 | Flop Bet (32) | x | x | 10 | 18 (56.3%) | 4 |
 | Flop Bet Turn Bet (10) | 3 | 1 | 3 | 1 (16.7%) | 2 |
+
+# 3Bet Pots
