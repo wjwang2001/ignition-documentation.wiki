@@ -14,12 +14,10 @@ vs Double Barrel
 | --- | --- | --- | --- |
 | 1032 | 426 | 504 | 88+14 |
 
-vs Double Barrel
-| Double Barreling | River Donk | Check Back | Triple + Call | Triple + Fold | Triple + Raise |
+| vs Double Barreling | River Donk | Checks Through | Triple + Call | Triple + Fold | Triple + Raise |
 | --- | --- | --- | --- | --- | --- |
-|  | 56 | 231 | 99 | 106 | 12 |
+| 504 | 56 | 231 | 99 | 106 | 12 |
 
-vs River Bet on Turn Check
-| Total | Fold | Call | Raise/Jam |
-| --- | --- | --- | --- |
-| 160 | 96 | 53 | 8+3 |
+| vs Flop CBet Turn Check | River Lead | Checks Through | Bet + Call | Bet + Fold | Bet + Raise |
+| --- | --- | --- | --- | --- | --- |
+| 1034 | 492 | 379 | 54 | 98 | 11 |
