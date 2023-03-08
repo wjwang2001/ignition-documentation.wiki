@@ -41,6 +41,18 @@ Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 # Facing 3Bets
+upswing:
+in position:
+
+AA-JJ (trapping)
+TT-66
+Strong broadways
+Suited Connectors (+ one gappers)
+55-22 should look to fold in general
+
+OOP:
+calling with fewer suited connectors, suited gappers and offsuit broadway hands.
+
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
