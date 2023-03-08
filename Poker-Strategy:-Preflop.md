@@ -35,6 +35,9 @@ Sample range of 8.3/8.9/11.16/13.12
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
 
+Sample range of 9.50/10.56/12.37/14.63
+
+<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 
 # Blind vs Blind
