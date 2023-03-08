@@ -15,8 +15,9 @@ The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suite
 | --- | --- | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
+# Facing Opens
 
-# 3Betting OOP
+## 3Betting OOP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
@@ -30,7 +31,7 @@ Sample range of 8.3/8.9/11.16/13.12
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200">
 
 
-# 3Betting IP
+## 3Betting IP
 | GTO (vs 2.5x Open) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
@@ -39,6 +40,7 @@ Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
 
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
+# Facing 3Bets
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
