@@ -1,23 +1,7 @@
 #SRP
 ## IP vs Blinds
-| Total | CBet | Check Back | Jam |
-| --- | --- | --- | --- |
-| 6542 | 4414 | 2113 | 15 |
-
-vs Cbet
-| Total | Fold | Call | Raise/Jam |
-| --- | --- | --- | --- |
-| 4414 | 1812 | 2210 | 365+27 |
-
-vs Double Barrel
-| Total | Fold | Call | Raise/Jam |
-| --- | --- | --- | --- |
-| 1032 | 426 | 504 | 88+14 |
-
-| vs Double Barreling | River Donk | Checks Through | Triple + Call | Triple + Fold | Triple + Raise |
+| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- |
-| 504 | 56 | 231 | 99 | 106 | 12 |
-
-| vs Flop CBet Turn Check | River Lead | Checks Through | Bet + Call | Bet + Fold | Bet + Raise |
-| --- | --- | --- | --- | --- | --- |
-| 1034 | 492 | 379 | 54 | 98 | 11 |
+| Flop (7466) | 924 | 2113 | 2218 | 1819 | 392 |
+| Double Barrel (504) | 56 | 231 | 99 | 106 | 12 |
+| Flop CBet Turn Check (1034) | 492 | 379 | 54 | 98 | 11 |
