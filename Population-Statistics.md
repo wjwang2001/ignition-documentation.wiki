@@ -17,7 +17,7 @@ vs Double Barrel
 vs Double Barrel
 | Double Barreling | River Donk | Check Back | Triple + Call | Triple + Fold | Triple + Raise |
 | --- | --- | --- | --- | --- | --- |
-| | 186 | 89 | 85 | 6+6 | 47+9 |
+|  | 56 | 231 | 99 | 106 | 12 |
 
 vs River Bet on Turn Check
 | Total | Fold | Call | Raise/Jam |
