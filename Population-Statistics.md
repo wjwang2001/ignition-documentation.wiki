@@ -25,5 +25,5 @@ Turn sizing between 4/7 and 6/7 (e.g. 2/3 or 3/4)
 Turn sizing between 8/7 and 11/7 (i.e. overbet)
 | Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- |
-| Flop Bet (32) | x | x | 10 | 18 (50.0%) | 4 |
+| Flop Bet (32) | x | x | 10 | 18 (56.3%) | 4 |
 | Flop Bet Turn Bet (10) | 3 | 1 | 3 | 1 (16.7%) | 2 |
