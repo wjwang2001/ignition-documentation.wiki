@@ -1,5 +1,5 @@
 # Opening Ranges
-While it is okay to have a limping strategy from SB according to GTO, we opt for a raise or fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
+While it is okay to have a limping strategy from SB according to GTO, we opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
 
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,10 @@ While it is okay to have a limping strategy from SB according to GTO, we opt for
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
 # Facing Opens
+In general, we do not want to have a cold call range except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+
+Here are the ranges for the general population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
+
 The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
 
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
