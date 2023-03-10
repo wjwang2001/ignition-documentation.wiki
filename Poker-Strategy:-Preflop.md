@@ -1,5 +1,5 @@
 # Opening Ranges
-While it is okay to have a limping strategy from SB according to GTO, we opt for a raise or fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in early positions and sizing up in later positions. However, it is also fine to just use a raise size of 2.5x for every position.
+While it is okay to have a limping strategy from SB according to GTO, we opt for a raise or fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in early positions and sizing up in later positions. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x.
 
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
