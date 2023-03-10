@@ -18,14 +18,15 @@ In general, we do not want to have a cold call range except when defending the B
 
 Here are the ranges for the general population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
 
-The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
-
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
-| Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
 | Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
+| Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
+
+The population tends to raise their premiums about 85-90% of the time, so when we considering the RFI range we can multiply by a factor of around 1.1 to 1.2.
+The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
 
 ## 3Betting OOP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
