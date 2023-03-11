@@ -20,13 +20,13 @@ Here are the ranges for the general population in comparison to GTO. Note that t
 
 | Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
-| Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
 | Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
+| Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
+| Population RFI (15% Inflation) | 18.37% | 20.83% | 26.30% | 35.90% | 36.12% | 
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 
-The population tends to raise their premiums about 85-90% of the time, so when we considering the RFI range we can multiply by a factor of around 1.1 to 1.2.
-The population VPIPs wider on the LJ + HJ (tend to open all pocket pairs + suited connectors) but tighter on the CO + BU (not stealing enough)
+The population tends to raise their premiums about 85-90% of the time, so when we can inflate the RFI range by a factor between 1.1 and 1.2. We can see that the population has a wider range from LJ + HJ, whereas from the BU and SB, they are not stealing nearly enough.
 
 ## 3Betting OOP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
