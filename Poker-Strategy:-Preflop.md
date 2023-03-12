@@ -1,5 +1,5 @@
 # Opening Ranges
-In general, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we also opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
+In general, we employ a **raise/fold** strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we also opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
 
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ In general, we employ a raise/fold strategy from all positions. While it is okay
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | 52.04% | 
 
 *Change GTOWizard sims to high rake (100 BB, simple, 50NL rake, 2.5x open, smaller 3bet sizing)
-Note that Ignition rake is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot and the max rake for 25 and 50 NL is 8BB, which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
+Note that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot and the max rake for 25 and 50 NL is 8BB, which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
