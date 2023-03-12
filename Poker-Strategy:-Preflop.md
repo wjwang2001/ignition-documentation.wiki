@@ -37,17 +37,18 @@ The population tends to raise their premiums about 85-90% of the time, so when w
 
 Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should generally be calling less from the BB against the population.
 
+### Sample Ranges
+
 | Sample Ranges (Tighter) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | BB Defense | 16.1% | 18.3% | 21.6% | 27.3% |
 | SB 3Bet | 7.84% | 8.90% | 11.16% | 12.22%-14.78% |
 
-### Sample Ranges
-Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
-
-| GTOWizard | Sample Range | 
+| BB Defense | SB 3Bet | 
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/BB_Defense.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200"> |
+
+Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
 
 
 ## 3Betting IP
@@ -72,7 +73,7 @@ The population tends to raise their premiums about 75-80% of the time, so when w
 In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. Note that in all positions except BU vs CO 3Bet, our opponent's range is tighter than the LJ range, so we should be massively overfolding compared to GTO.
 | 100BB Deep | 200BB Deep | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_200BB.png" width="400"> |
 
 ## Defending IP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
@@ -102,24 +103,3 @@ However, the population 3betting range is merged, so as a response from the SB, 
 - steal more from the SB
 - overfold to BB 3bet
 - start with more checking postflop
-
-Since our range is much wider than the BB in addition to being OOP, we should frequently check instead of CBet the flop. However, assuming that the population is unaware and won't adjust to our wider range, CBetting can still be an auto-profit line. 
-
-Here is the action distribution over the 1546 SB vs BB SRP hands in our sample data (as of 02/27/23): 
-- Check (707)
-- CBet (833)
-- All-in (6)
-
-Here is the sizing distribution over the 833 CBets:
-| Size Interval | Primary Size | Fold | Call | Raise | All-in | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| All |  | 300 (~36%) | 443 | 89 | 1 | 833 |
-| (0, 2/7)   | Min Bet | 7 (~18.4%) | 22 | 9 | 0 | 38 |
-| (2/7, 3/7) | 1/3 Pot | 72 (~30%) | 136 | 31 | 1 | 240 |
-| (3/7, 4/7) | 1/2 Pot | 138 (~37%) | 206 | 29 | 0 | 373 |
-| (4/7, 5/7) | 2/3 Pot | 20 (~39%) | 28 | 3 | 0 | 51 |
-| (5/7, 6/7) | 3/4 Pot | 34 (~40%) | 35 | 15 | 0 | 84 |
-| (6/7, 8/7) |     Pot | 24 (~58.5%) | 15 | 2 | 0 | 41 |
-| (8/7,    ) | Overbet | 5 (~83%) | 1 | 0 | 0 | 6 |
-
-From the table above, betting 1/3 pot, 1/2 pot, and 3/4 pot seem to be auto-profits. It seems that for bet sizes ranging from 1/2 to 3/4 that the population's BB calling range is relatively static to the point that 2/3 pot and 3/4 pot are not auto-profits. 
