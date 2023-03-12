@@ -26,16 +26,16 @@ Here are the ranges for the general population in comparison to GTO. Note that t
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 
-The population tends to raise their premiums about 85-90% of the time, so when we can inflate the RFI range by a factor between 1.1 and 1.2. We can see that the population has a wider range from LJ + HJ, whereas from the BU and SB, they are not stealing nearly enough.
+The population tends to raise their premiums about 85-90% of the time, so when we can inflate the RFI range by a factor between 1.1 and 1.2. We can see that the population has a wider range from EP, whereas from late positions and the SB, they are not stealing nearly enough.
 
-## 3Betting OOP
+## Defending OOP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
 | BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
 | BB Call | 18.3% | 19.4% | 21.2% | 24.1% |
 
-However, the majority of the population opens to 3x instead of 2.5x, which means we have worse pot odds, so we should be calling less from the BB against these larger open sizes.
+Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should generally be calling less from the BB against the population.
 
 Sample range of 8.3/8.9/11.16/13.12
 
@@ -58,17 +58,20 @@ OOP:
 | 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
 | Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
 
-upswing:
+
 in position:
+| GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- |
+| SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
+| BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
+| BB Call | 18.3% | 19.4% | 21.2% | 24.1% |
 
-AA-JJ (trapping)
-TT-66
-Strong broadways
-Suited Connectors (+ one gappers)
-55-22 should look to fold in general
-
-OOP:
-calling with fewer suited connectors, suited gappers and offsuit broadway hands.
+| Population | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- |
+| SB 3Bet | 5.4% | 5.5% | 8.6% | 9.7% |
+| SB Call | 12.5% | 12.3% | 13.0% | 12.8% |
+| BB 3Bet | 4.7% | 5.0% | 7.9% | 7.5% |
+| BB Call | 24.9% | 27.1% | 29.6% | 28.6% |
 
 
 # Blind vs Blind
