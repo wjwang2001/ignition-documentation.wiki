@@ -1,5 +1,5 @@
 # Opening Ranges
-In general, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we also opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
+When opening, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we still opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down from EP and sizing up from LP. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
 
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ In general, we employ a raise/fold strategy from all positions. While it is okay
 - 2.5x open size
 - Smaller 3Bet sizing
 
-Note that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot and the max rake for 25 and 50 NL is 8BB, which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
+Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot (5% on any pot under 800BB) and the max rake for 25 and 50 NL is 8BB per pot (5% on any pot under 160BB), which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
@@ -22,9 +22,10 @@ Note that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% 
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_BU.png" width="200"> |
 
 # Facing Opens
-In general, we employ a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+When facing opens, we employ a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
 
 Here are the opening ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
+The population tends to raise their premiums about 85-90% of the time, so we can inflate the RFI range by a factor of around 1.1 - 1.2. The population has a wider range from EP, whereas from late positions and the SB, they are not stealing enough.
 
 | Population Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -34,18 +35,19 @@ Here are the opening ranges for the 5NL population in comparison to GTO. Note th
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 17.8% | 21.8% | 29.0% | 41.6% | 43.6% | 
 
-The population tends to raise their premiums about 85-90% of the time, so when we can inflate the RFI range by a factor of around 1.1 - 1.2. We can see that the population has a wider range from EP, whereas from late positions and the SB, they are not stealing nearly enough.
 
 ## Defending OOP
+Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
+
 | Facing Opens OOP (vs 2.5x) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | BB Call (GTOWizard) | 18.3% | 19.4% | 21.2% | 24.1% |
 | BB 3Bet (GTOWizard) | 5.9% | 7.6% | 9.9% | 14.2% |
 | SB 3Bet (GTOWizard) | 7.4% | 8.9% | 11.3% | 15.5% |
 
-Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should exploitatively be calling less from the BB against the population.
 
 ### Sample Ranges
+Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should exploitatively be calling less from the BB against the population.
 
 | Facing Population Opens OOP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
@@ -56,7 +58,7 @@ Note that a large percentage of the population opens to 3x instead of 2.5x, whic
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/BB_Defense.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/3Bet_OOP_SB.png" width="200"> |
 
-Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
+
 
 
 ## 3Betting IP
@@ -80,33 +82,37 @@ In general, we want to have much tighter calling and 4Bet ranges against the pop
 | Population BB Call | 24.9% | 27.1% | 29.6% | 28.6% |
 
 ## Defending OOP
+The population tends to 3Bet their premiums about 75-80% of the time, so we can inflate the 3Bet range by a factor between 1.25 and 1.33. Since the population is 3Betting much tighter than GTO, we should generally give them a lot of respect, especially when they size up over 3x.
+
 | Facing 3Bets OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | Population 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
 | Population 3Bet (30% Inflation) | 7.0% | 7.7% | 8.1% | 8.1% | 9.1% | 10.9% |
 | GTOWizard 3Bet | 8.2% | 8.7% | 9.3% | 10.1% | 11.1% | 13.1% |
 
-The population tends to raise their premiums about 75-80% of the time, so when we can inflate the RFI range by a factor between 1.25 and 1.33. We can see that the population is 3Betting much tighter than GTO, so we should generally give them a lot of respect, especially when they size up over 3x.
-
-In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. Given how strong our opponents' 3Betting ranges are, we can consider folding hands as strong as AQo, ATs, and even TT.
+In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 8.2%. Given how strong our opponents' 3Betting ranges are, we can consider folding hands as strong as AQo, ATs, and TT.
 | 100BB Deep | 200BB Deep | 
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_200BB.png" width="400"> |
 
 ## Defending IP
+Again, the population tends to 3Bet their premiums about 75-80% of the time, so we inflate the 3Bet range by 30%. With the exception of BU, the population is generally pretty close to GTO in terms of frequency, although still slightly tighter from the HJ.
+
 | Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
-| SB 3Bet (Population) | 5.4% | 5.5% | 8.6% | 9.7% |
-| SB 3Bet (GTOWizard) | 7.4% | 8.9% | 11.3% | 15.5% |
-| BB 3Bet (Population) | 4.7% | 5.0% | 7.9% | 7.5% |
-| BB 3Bet (GTOWizard) | 5.9% | 7.6% | 9.9% | 14.2% |
+| Population SB 3Bet | 5.4% | 5.5% | 8.6% | 9.7% |
+| Population SB 3Bet (30% Inflation) | 7.0% | 7.2% | 11.2% | 12.6% |
+| GTOWizard SB 3Bet | 7.4% | 8.9% | 11.3% | 15.5% |
+| Population BB 3Bet | 4.7% | 5.0% | 7.9% | 7.5% |
+| Population BB 3Bet (30% Inflation) | 6.1% | 6.5% | 10.3% | 9.8% |
+| GTOWizard BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
 
-Range inflation: .75-.85 so still probably around 30%
+| LJ vs SB | CO vs SB | 
+| --- | --- |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsSB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_COvsBB.png" width="400"> |
 
 # Blind vs Blind
-The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
-
-The sample range 3Bets 20.81% of hands and calls with 27.60% of hands. 
+The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). The sample range 3Bets 20.81% of hands and calls with 27.60% of hands. 
 
 | GTOWizard | Sample Range | 
 | --- | --- |
