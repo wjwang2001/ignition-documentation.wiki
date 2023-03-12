@@ -51,14 +51,13 @@ Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 # Facing 3Bets
-OOP:
+## Defending OOP
 | Population | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
 | Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
 
-
-in position:
+## Defending IP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
