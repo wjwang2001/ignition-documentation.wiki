@@ -82,7 +82,7 @@ In general, we want to have much tighter calling and 4Bet ranges against the pop
 | Population BB Call | 24.9% | 27.1% | 29.6% | 28.6% |
 
 ## Defending OOP
-The population tends to 3Bet their premiums about 75-80% of the time, so we can inflate the 3Bet range by a factor between 1.25 and 1.33. Since the population is 3Betting much tighter than GTO, we should generally give them a lot of respect, especially when they size up over 3x.
+The population tends to 3Bet their premiums about 75-80% of the time, so we can inflate the 3Bet range by a factor between 1.25 and 1.33. Even after inflation, the population is 3Betting much tighter than GTO, so we should generally give them a lot of respect, especially when they size over 3x.
 
 | Facing 3Bets OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -96,14 +96,19 @@ In terms of how much respect we should be giving our opponents, consider the fol
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_200BB.png" width="400"> |
 
 ## Defending IP
-Again, the population tends to 3Bet their premiums about 75-80% of the time, so we inflate the 3Bet range by 30%. The population is generally pretty close to GTO in terms of frequency, although they don't 3Bet enough against HJ and especially against BU.
+Again, the population tends to 3Bet their premiums about 75-80% of the time, so we inflate the 3Bet range by 30%. 
 
 | Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | Population SB 3Bet | 5.4% | 5.5% | 8.6% | 9.7% |
+| Population BB 3Bet | 4.7% | 5.0% | 7.9% | 7.5% |
+
+The population is generally pretty close to GTO in terms of frequency, although they don't 3Bet enough against HJ and especially against BU.
+
+| Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- |
 | Population SB 3Bet (30% Inflation) | 7.0% | 7.2% | 11.2% | 12.6% |
 | GTOWizard SB 3Bet | 7.4% | 8.9% | 11.3% | 15.5% |
-| Population BB 3Bet | 4.7% | 5.0% | 7.9% | 7.5% |
 | Population BB 3Bet (30% Inflation) | 6.1% | 6.5% | 10.3% | 9.8% |
 | GTOWizard BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
 
