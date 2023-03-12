@@ -55,8 +55,9 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 | Facing Opens IP (GTO vs 2.5x) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
-| Sample Range | 8.75% | 8.75% | 9.50% | 9.80 - 10.56% | 12.37% | 14.63% |
+| Sample Ranges | 8.75% | 8.75% | 9.50% | 9.80 - 10.56% | 12.37% | 14.63% |
 
+### Sample Ranges
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 # Facing 3Bets
