@@ -49,7 +49,7 @@ Note that a large percentage of the population opens to 3x instead of 2.5x, whic
 
 | Facing Population Opens OOP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
-| BB Defense (Tighter than GTO) | 16.1% | 18.3% | 21.6% | 27.3% |
+| BB Defense (Tighter than GTO) | 16.14% | 18.25% | 21.57% | 27.30% |
 | SB 3Bet | 7.84% | 8.90% | 11.16% | 12.22 - 14.78% |
 
 | BB Defense | SB 3Bet | 
@@ -101,12 +101,12 @@ In terms of how much respect we should be giving our opponents, consider the fol
 | BB 3Bet (Population) | 4.7% | 5.0% | 7.9% | 7.5% |
 | BB 3Bet (GTOWizard) | 5.9% | 7.6% | 9.9% | 14.2% |
 
-Range inflation: .75-.85 maybe
+Range inflation: .75-.85 so still probably around 30%
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
 
-The sample 3Betting range consists of 22.32% of hands. 
+The sample range 3Bets 20.81% of hands and calls with 27.60% of hands. 
 
 | GTOWizard | Sample Range | 
 | --- | --- |
