@@ -96,8 +96,7 @@ In terms of how much respect we should be giving our opponents, consider the fol
 | BB 3Bet (Population) | 4.7% | 5.0% | 7.9% | 7.5% |
 | BB 3Bet (GTO) | 5.9% | 7.6% | 9.9% | 14.2% |
 
-The population tends to overcall from both the SB and the BB, while they don't 3Bet nearly enough from either position.
-
+Need to account for range inflation oops
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
@@ -111,4 +110,4 @@ The sample 3Betting range consists of 22.32% of hands.
 Note that the population's calling range is reasonable (about 32.7% of hands). However, the population 3Betting range is merged (about 10.5% of hands, 13.7% after 30% inflation) and not polarized. As a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
 - steal more from the SB
 - overfold to BB 3Bets
-- start with more checking postflop
+- Given our much wider range, we should also adjust postflop by checking more
