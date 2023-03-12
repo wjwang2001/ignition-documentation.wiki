@@ -46,6 +46,7 @@ Sample range of 8.3/8.9/11.16/13.12
 | GTO (vs 2.5x Open) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
+| Sample Range | 8.75% | 8.75% | 9.50% | 9.80% (10.56%) | 12.37% | 14.63% |
 
 Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
 
