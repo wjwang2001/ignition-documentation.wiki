@@ -4,9 +4,12 @@ In general, we employ a raise/fold strategy from all positions. While it is okay
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
-| GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
+| GTOWizard* (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 | [AlvinTeachesPoker](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | 52.04% | 
+
+*Change GTOWizard sims to high rake (100 BB, simple, 50NL rake, 2.5x open, smaller 3bet sizing)
+Note that Ignition rake is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot and the max rake for 25 and 50 NL is 8BB, which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
@@ -110,4 +113,4 @@ The sample 3Betting range consists of 22.32% of hands.
 Note that the population's calling range is reasonable (about 32.7% of hands). However, the population 3Betting range is merged (about 10.5% of hands, 13.7% after 30% inflation) and not polarized. As a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
 - steal more from the SB
 - overfold to BB 3Bets
-- Given our much wider range, we should also adjust postflop by checking more
+- given our much wider range, we should also adjust postflop by checking more
