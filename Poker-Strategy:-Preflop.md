@@ -90,13 +90,13 @@ The population tends to 3Bet their premiums about 75-80% of the time, so we can 
 | Population 3Bet (30% Inflation) | 7.0% | 7.7% | 8.1% | 8.1% | 9.1% | 10.9% |
 | GTOWizard 3Bet | 8.2% | 8.7% | 9.3% | 10.1% | 11.1% | 13.1% |
 
-In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 8.2%. Given how strong our opponents' 3Betting ranges are, we can consider folding hands as strong as AQo, ATs, and TT.
+In terms of how much respect we should be giving our opponents, consider the following GTO LJ vs HJ 3Bet defense charts where the HJ has a 3Bet frequency of 8.2%, which is tighter than all but the HJ/CO vs BU 3Bet ranges. Given how strong our opponents' 3Betting ranges are, we should consider folding hands as strong as AQo, ATs, and TT.
 | 100BB Deep | 200BB Deep | 
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsHJ_200BB.png" width="400"> |
 
 ## Defending IP
-Again, the population tends to 3Bet their premiums about 75-80% of the time, so we inflate the 3Bet range by 30%. With the exception of BU, the population is generally pretty close to GTO in terms of frequency, although still slightly tighter from the HJ.
+Again, the population tends to 3Bet their premiums about 75-80% of the time, so we inflate the 3Bet range by 30%. The population is generally pretty close to GTO in terms of frequency, although they don't 3Bet enough against HJ and especially against BU.
 
 | Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
@@ -107,9 +107,11 @@ Again, the population tends to 3Bet their premiums about 75-80% of the time, so 
 | Population BB 3Bet (30% Inflation) | 6.1% | 6.5% | 10.3% | 9.8% |
 | GTOWizard BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
 
-| LJ vs SB | CO vs SB | 
+Since the population's 3Bet range from both the SB and BB is mostly linear, we can look at the responses of the LJ and CO against the linear GTO SB 3Bet ranges (in contrast to the GTO BB 3Bet range which has more polarization). Given how strong our opponents' 3Betting ranges are against EP, we should consider flatting hands as strong as AKo and QQ.
+
+| LJ vs SB (7.4% SB 3Bet Range) | CO vs SB (11.3% SB 3Bet Range) | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsSB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_COvsBB.png" width="400"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_LJvsSB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/GTO_Ranges/4Bet_COvsSB.png" width="400"> |
 
 # Blind vs Blind
 The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). The sample range 3Bets 20.81% of hands and calls with 27.60% of hands. 
