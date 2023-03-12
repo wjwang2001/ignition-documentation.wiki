@@ -54,6 +54,7 @@ Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
 ## Defending OOP
 | Population | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
+| GTO 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
 | 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
 | Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
 
