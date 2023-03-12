@@ -6,7 +6,7 @@ While it is okay to have a limping strategy from SB according to GTO, we opt for
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 | [AlvinTeachesPoker](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
-| Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | | 
+| Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | 52.04% | 
 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
@@ -18,7 +18,7 @@ In general, we do not want to have a cold call range except when defending the B
 
 Here are the ranges for the general population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
 
-| Position | Lojack | Hijack | Cutoff | Button | Small Blind | 
+| Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
 | Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
 | Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
@@ -31,32 +31,48 @@ The population tends to raise their premiums about 85-90% of the time, so when w
 ## Defending OOP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
-| SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
-| BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
 | BB Call | 18.3% | 19.4% | 21.2% | 24.1% |
+| BB 3Bet | 5.9% | 7.6% | 9.9% | 14.2% |
+| SB 3Bet | 7.3% | 8.7% | 11.1% | 15.1% |
 
 Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should generally be calling less from the BB against the population.
 
-<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200">
+| Sample Ranges (Tighter) | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- |
+| BB Defense | 16.1% | 18.3% | 21.6% | 27.3% |
+| SB 3Bet | 7.84% | 8.90% | 11.16% | 12.22%-14.78% |
+
+### Sample Ranges
+Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
+
+| GTOWizard | Sample Range | 
+| --- | --- |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/BB_Defend.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200"> |
 
 
 ## 3Betting IP
 | GTO (vs 2.5x Open) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
-| Sample Range | 8.75% | 8.75% | 9.50% | 9.80% (10.56%) | 12.37% | 14.63% |
-
-Sample range of x/8.75/9.50/9.80 (10.56)/12.37/14.63
+| Sample Range | 8.75% | 8.75% | 9.50% | 9.80%-10.56% | 12.37% | 14.63% |
 
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 # Facing 3Bets
 ## Defending OOP
-| Population | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
+| Facing Open OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
+| Population Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
+| Population 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
+| Population 3Bet (30% Inflation) | 7.0% | 7.7% | 8.1% | 8.1% | 9.1% | 10.9% |
 | GTO 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
-| 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
-| Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
+
+The population tends to raise their premiums about 75-80% of the time, so when we can inflate the RFI range by a factor between 1.25 and 1.33. We can see that the population is 3Betting much tighter than GTO, so we should generally give them a lot of respect, especially when they size up over 3x.
+
+In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. Note that in all positions except BU vs CO 3Bet, our opponent's range is tighter than the LJ range, so we should be massively overfolding compared to GTO.
+| 100BB Deep | 200BB Deep | 
+| --- | --- |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> |
 
 ## Defending IP
 | GTO (vs 2.5x Open) | Lojack | Hijack | Cutoff | Button | 
