@@ -40,3 +40,38 @@ Turn sizing between 8/7 and 11/7 (i.e. overbet)
 | Flop Bet Turn Bet (10) | 3 | 1 | 3 | 1 (16.7%) | 2 |
 
 # 3Bet Pots
+
+# Blind vs Blind
+The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
+
+The sample range consists of 22.32% of hands. 
+
+| GTOWizard | Sample Range | 
+| --- | --- |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
+
+However, the population 3betting range is merged, so as a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
+- steal more from the SB
+- overfold to BB 3bet
+- start with more checking postflop
+
+Since our range is much wider than the BB in addition to being OOP, we should frequently check instead of CBet the flop. However, assuming that the population is unaware and won't adjust to our wider range, CBetting can still be an auto-profit line. 
+
+Here is the action distribution over the 1546 SB vs BB SRP hands in our sample data (as of 02/27/23): 
+- Check (707)
+- CBet (833)
+- All-in (6)
+
+Here is the sizing distribution over the 833 CBets:
+| Size Interval | Primary Size | Fold | Call | Raise | All-in | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| All |  | 300 (~36%) | 443 | 89 | 1 | 833 |
+| (0, 2/7)   | Min Bet | 7 (~18.4%) | 22 | 9 | 0 | 38 |
+| (2/7, 3/7) | 1/3 Pot | 72 (~30%) | 136 | 31 | 1 | 240 |
+| (3/7, 4/7) | 1/2 Pot | 138 (~37%) | 206 | 29 | 0 | 373 |
+| (4/7, 5/7) | 2/3 Pot | 20 (~39%) | 28 | 3 | 0 | 51 |
+| (5/7, 6/7) | 3/4 Pot | 34 (~40%) | 35 | 15 | 0 | 84 |
+| (6/7, 8/7) |     Pot | 24 (~58.5%) | 15 | 2 | 0 | 41 |
+| (8/7,    ) | Overbet | 5 (~83%) | 1 | 0 | 0 | 6 |
+
+From the table above, betting 1/3 pot, 1/2 pot, and 3/4 pot seem to be auto-profits. It seems that for bet sizes ranging from 1/2 to 3/4 that the population's BB calling range is relatively static to the point that 2/3 pot and 3/4 pot are not auto-profits. 
