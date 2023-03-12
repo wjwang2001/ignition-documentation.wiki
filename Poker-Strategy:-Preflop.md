@@ -14,7 +14,7 @@ In general, we use a raise/fold strategy from all positions. While it is okay to
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
 # Facing Opens
-In general, we use a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+In general, we use a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
 
 Here are the ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
 
@@ -62,7 +62,7 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 # Facing 3Bets
 
 ## Defending OOP
-| Facing Population 3Bets OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
+| Facing 3Bets OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | Population Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
 | GTO Call | % | % | % | % | % | % |
@@ -79,7 +79,7 @@ In terms of how much respect we should be giving our opponents, consider the fol
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_200BB.png" width="400"> |
 
 ## Defending IP
-| Facing Population 3Bets IP | Lojack | Hijack | Cutoff | Button | 
+| Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
 | SB Call (Population) | 12.5% | 12.3% | 13.0% | 12.8% |
 | BB Call (Population) | 24.9% | 27.1% | 29.6% | 28.6% |
@@ -90,9 +90,11 @@ In terms of how much respect we should be giving our opponents, consider the fol
 | BB 3Bet (Population) | 4.7% | 5.0% | 7.9% | 7.5% |
 | BB 3Bet (GTO) | 5.9% | 7.6% | 9.9% | 14.2% |
 
+The population tends to overcall from both the SB and the BB, while they don't 3Bet nearly enough from either position.
+
 
 # Blind vs Blind
-The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
+The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3Betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
 
 The sample 3Betting range consists of 22.32% of hands. 
 
@@ -100,7 +102,7 @@ The sample 3Betting range consists of 22.32% of hands.
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
 
-However, the population 3betting range is merged, so as a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
+Note that the population's calling range is reasonable (about 32.7% of hands). However, the population 3Betting range is merged (about 10.5% of hands, 13.7% after 30% inflation) and not polarized. As a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
 - steal more from the SB
-- overfold to BB 3bet
+- overfold to BB 3Bets
 - start with more checking postflop
