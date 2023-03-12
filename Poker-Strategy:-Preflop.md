@@ -1,5 +1,5 @@
 # Opening Ranges
-In general, we use a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we also opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
+In general, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we also opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down in EP and sizing up in CO and BU. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
 
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -14,9 +14,9 @@ In general, we use a raise/fold strategy from all positions. While it is okay to
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
 
 # Facing Opens
-In general, we use a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+In general, we employ a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
 
-Here are the ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
+Here are the opening ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
 
 | Population Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,9 @@ Here are the ranges for the 5NL population in comparison to GTO. Note that the m
 | GTOWizard (2.5x) | 18.0% | 22.1% | 29.2% | 42.5% | 43.6% | 
 
 The population tends to raise their premiums about 85-90% of the time, so when we can inflate the RFI range by a factor of around 1.1 - 1.2. We can see that the population has a wider range from EP, whereas from late positions and the SB, they are not stealing nearly enough.
+
+
+
 
 ## Defending OOP
 | Facing Opens OOP (GTO vs 2.5x) | Lojack | Hijack | Cutoff | Button | 
@@ -55,18 +58,24 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 | Facing Opens IP (GTO vs 2.5x) | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3Bet | 8.3% | 8.7% | 9.2% | 10.2% | 11.1% | 13.2% |
-| Sample Ranges | 8.75% | 8.75% | 9.50% | 9.80 - 10.56% | 12.37% | 14.63% |
+| Sample Range | 8.75% | 8.75% | 9.50% | 9.80 - 10.56% | 12.37% | 14.63% |
 
-### Sample Ranges
+### Sample Range
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
 
 # Facing 3Bets
+In general, we want to have much tighter calling and 4Bet ranges against the population compared to GTO ranges. This is because the population has a tendency to overcall from every position when facing open raises. The population puts a lot of the GTO 3Betting range into their calling range, which mean their 3Betting range is much tighter than GTO.
+| Facing Opens IP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
+| --- | --- | --- | --- | --- | --- | --- |
+| Population IP Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
+
+| Facing Opens OOP | Lojack | Hijack | Cutoff | Button | 
+| --- | --- | --- | --- | --- |
+| Population SB Call | 12.5% | 12.3% | 13.0% | 12.8% |
+| Population BB Call | 24.9% | 27.1% | 29.6% | 28.6% |
 
 ## Defending OOP
 | Facing 3Bets OOP | HJ vs LJ | CO vs LJ | BU vs LJ | CO vs HJ | BU vs HJ | BU vs CO |
-| --- | --- | --- | --- | --- | --- | --- |
-| Population Call | 9.1% | 9.9% | 13.1% | 10.5% | 12.4% | 12.8% |
-| GTO Call | % | % | % | % | % | % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Population 3Bet | 5.4% | 5.9% | 6.2% | 6.2% | 7.0% | 8.4% |
 | Population 3Bet (30% Inflation) | 7.0% | 7.7% | 8.1% | 8.1% | 9.1% | 10.9% |
@@ -74,17 +83,13 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 
 The population tends to raise their premiums about 75-80% of the time, so when we can inflate the RFI range by a factor between 1.25 and 1.33. We can see that the population is 3Betting much tighter than GTO, so we should generally give them a lot of respect, especially when they size up over 3x.
 
-In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. 
+In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. Given how strong our opponents' 3Betting ranges are, we can consider folding hands as strong as AQo, ATs, and even TT.
 | 100BB Deep | 200BB Deep | 
 | --- | --- |
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_200BB.png" width="400"> |
 
 ## Defending IP
 | Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
-| --- | --- | --- | --- | --- |
-| SB Call (Population) | 12.5% | 12.3% | 13.0% | 12.8% |
-| BB Call (Population) | 24.9% | 27.1% | 29.6% | 28.6% |
-| BB Call (GTO) | 18.3% | 19.4% | 21.2% | 24.1% |
 | --- | --- | --- | --- | --- |
 | SB 3Bet (Population) | 5.4% | 5.5% | 8.6% | 9.7% |
 | SB 3Bet (GTO) | 7.3% | 8.7% | 11.1% | 15.1% |
