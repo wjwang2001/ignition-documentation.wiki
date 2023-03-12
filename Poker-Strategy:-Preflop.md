@@ -47,7 +47,7 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 
 | GTOWizard | Sample Range | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/BB_Defend.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/BB_Defense.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200"> |
 
 
 ## 3Betting IP
