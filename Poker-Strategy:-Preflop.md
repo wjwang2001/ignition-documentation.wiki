@@ -19,7 +19,7 @@ Note that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
 | --- | --- | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/RFI_BU.png" width="200"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/RFI_BU.png" width="200"> |
 
 # Facing Opens
 In general, we employ a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
@@ -54,7 +54,7 @@ Note that a large percentage of the population opens to 3x instead of 2.5x, whic
 
 | BB Defense | SB 3Bet | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/BB_Defense.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/BB_Defense.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/3Bet_OOP_SB.png" width="200"> |
 
 Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
 
@@ -66,7 +66,7 @@ Recall that the more callers there are, the tighter our ranges should be (don't 
 | Sample Range | 8.75% | 8.75% | 9.50% | 9.80 - 10.56% | 12.37% | 14.63% |
 
 ### Sample Range
-<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_IP.png" width="200">
+<img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/3Bet_IP.png" width="200">
 
 # Facing 3Bets
 In general, we want to have much tighter calling and 4Bet ranges against the population compared to GTO ranges. This is because the population has a tendency to overcall from every position when facing open raises. The population puts a lot of the GTO 3Betting range into their calling range, which mean their 3Betting range is much tighter than GTO.
@@ -91,7 +91,7 @@ The population tends to raise their premiums about 75-80% of the time, so when w
 In terms of how much respect we should be giving our opponents, consider the following GTO HJ vs LJ 3Bet defense charts where the LJ has a 3Bet frequency of 9.1%. Given how strong our opponents' 3Betting ranges are, we can consider folding hands as strong as AQo, ATs, and even TT.
 | 100BB Deep | 200BB Deep | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/4Bet_LJ_vs_HJ_200BB.png" width="400"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/4Bet_LJ_vs_HJ_100BB.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/4Bet_LJ_vs_HJ_200BB.png" width="400"> |
 
 ## Defending IP
 | Facing 3Bets IP | Lojack | Hijack | Cutoff | Button | 
@@ -110,7 +110,7 @@ The sample 3Betting range consists of 22.32% of hands.
 
 | GTOWizard | Sample Range | 
 | --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
+| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/3Bet_BBvsSB.png" width="400"> |
 
 Note that the population's calling range is reasonable (about 32.7% of hands). However, the population 3Betting range is merged (about 10.5% of hands, 13.7% after 30% inflation) and not polarized. As a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
 - steal more from the SB
