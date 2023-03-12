@@ -37,8 +37,6 @@ The population tends to raise their premiums about 85-90% of the time, so when w
 
 Note that a large percentage of the population opens to 3x instead of 2.5x, which gives us worse pot odds to call. Given that the population's opening ranges are also tighter than the GTO 2.5x opening ranges, we should generally be calling less from the BB against the population.
 
-Sample range of 8.3/8.9/11.16/13.12
-
 <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_OOP_SB.png" width="200">
 
 
