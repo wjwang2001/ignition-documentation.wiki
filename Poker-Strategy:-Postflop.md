@@ -40,19 +40,14 @@ Turn sizing between 8/7 and 11/7 (i.e. overbet)
 | Flop Bet Turn Bet (10) | 3 | 1 | 3 | 1 (16.7%) | 2 |
 
 # 3Bet Pots
+| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
+| --- | --- | --- | --- | --- | --- |
+| Flop (1496) | 144+15 | 288 | 18+513 | 7+370 | 106+35 |
+| Flop Bet (513) | 27+6 | 198 | 9+114 | 8+103 | 26+22 |
+| Flop Bet Turn Check (198) | 78+9 | 84 | 1+11 | 0+14 | 1 |
+| Flop Bet Turn Bet (114) | 12+8 | 43 | 8+15 | 9+14 | 5 |
 
 # Blind vs Blind
-The RFI range for the SB should generally be pretty close to the RFI for the BU. In response, the BB should be [3betting a polarized range](https://www.youtube.com/watch?v=a0a_rkvXgHU&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=113s). 
-
-The sample range consists of 22.32% of hands. 
-
-| GTOWizard | Sample Range | 
-| --- | --- |
-| <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB_GTOWizard.png" width="400"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/3Bet_BBvsSB.png" width="400"> |
-
-However, the population 3betting range is merged, so as a response from the SB, we can implement the following [exploits](https://www.youtube.com/watch?v=5vZySd9rhnM&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=97s):
-- steal more from the SB
-- overfold to BB 3bet
 - start with more checking postflop
 
 Since our range is much wider than the BB in addition to being OOP, we should frequently check instead of CBet the flop. However, assuming that the population is unaware and won't adjust to our wider range, CBetting can still be an auto-profit line. 
