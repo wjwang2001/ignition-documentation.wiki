@@ -42,10 +42,10 @@ Turn sizing between 8/7 and 11/7 (i.e. overbet)
 # 3Bet Pots
 | Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- |
-| Flop (1496) | 144+15 | 288 | 18+513 | 7+370 | 106+35 |
-| Flop Bet (513) | 27+6 | 198 | 9+114 | 8+103 | 26+22 |
-| Flop Bet Turn Check (198) | 78+9 | 84 | 1+11 | 0+14 | 1 |
-| Flop Bet Turn Bet (114) | 12+8 | 43 | 8+15 | 9+14 | 5 |
+| Flop (1496) | 144+15 | 288 | 18+513 | 7+370 (35.9%) | 106+35 |
+| Flop Bet (513) | 27+6 | 198 | 9+114 | 8+103 (39.4%) | 26+22 |
+| Flop Bet Turn Check (198) | 78+9 | 84 | 1+11 | 0+14 (51.9%) | 1 |
+| Flop Bet Turn Bet (114) | 12+8 | 43 | 8+15 | 9+14 (45.1%) | 5 |
 
 # Blind vs Blind
 - start with more checking postflop
