@@ -8,7 +8,8 @@
 | Flop Bet Turn Bet (504) | 56 | 231 | 99 | 106 (48.8%) | 12 |
 
 ### Flop CBet
-CBet sizing between 2/7 and 3/7 (e.g. 1/3)
+Often times, we would like to range CBet the flop for a small sizing. Not only is this GTO approved for certain board textures, but CBetting 1/3 pot is an auto-profit as it generates over 30% fold equity when it only needs 25%.
+
 | Line Frequency | Donk or Lead | Check/Check | Bet | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- | --- |
 | Flop (1571) | x | x | 1571 | 878 | 537 (34.2%) | 156 |
@@ -16,7 +17,22 @@ CBet sizing between 2/7 and 3/7 (e.g. 1/3)
 | Flop Bet Turn Check (436) | 186 (42.7%) | 168 | 82 | 26 | 51 (62.2%) | 5 |
 | Flop Bet Turn Bet (163) | 17 | 60 | 86 | 40 | 39 (45.3%) | 7 |
 
+In general, most CBet sizings are auto-profits as the OOP opponent who is calling wider than they are supposed to has to overfold the flop, or will be run over on future streets.
+
+| Sizing | Bet/Call | Bet/Fold | Bet/Raise |
+| --- | --- | --- | --- |
+| non All-in | 2375 | 1967 | 428 |
+| (0, 2/7) | 100 | 41 (24.7%) | 25 |
+| (2/7, 3/7) | 878 | 537 (34.2%) | 156 |
+| (3/7, 4/7) | 830 | 671 (41.0%) | 136 |
+| (4/7, 6/7) | 448 | 502 (48.4%) | 87 |
+| (6/7, 8/7) | 114 | 199 (59.2%) | 23 |
+| (8/7, 11/7) | 3 | 11 | 0 |
+| (11/7, ) | 1 | 4 | 0 |
+
 ### Turn CBet
+If we compare the following turn CBet sizings after betting small on the flop, we see that sizing to 2/3 or 3/4 is an auto-profit, with a 2/3 CBet generating over 50% fold equity when it only needs 40%. On the other hand, an overbet does not necessarily generate the required fold equity to be an auto-profit. 
+
 Turn sizing between 4/7 and 6/7 (e.g. 2/3 or 3/4)
 | Line Frequency | Donk or Lead | Check/Check | Bet | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,13 +49,13 @@ Turn sizing between 8/7 and 11/7 (i.e. overbet)
 River vs Double Barrel
 | Sizing | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- |
-| non All-in | 85 | 89 | 12 |
+| non All-in | 92 | 97 | 13 |
 | (0, 1/7) | 5 | 0 | 5 |
-| (1/7, 3/7) | 17 | 5 | 1 |
-| (3/7, 4/7) | 13 | 18 | 3 |
-| (4/7, 6/7) | 32 | 40 | 6 |
-| (6/7, 8/7) | 15 | 17 | 1 |
-| (8/7, 11/7) | 2 | 5 | 1 |
+| (1/7, 3/7) | 18 | 5 | 1 |
+| (3/7, 4/7) | 15 | 20 | 4 |
+| (4/7, 6/7) | 33 | 43 | 6 |
+| (6/7, 8/7) | 18 | 19 | 1 |
+| (8/7, 11/7) | 2 | 6 | 1 |
 | (11/7, ) | 1 | 3 | 0 |
 
 # 3Bet Pots
