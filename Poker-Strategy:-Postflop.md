@@ -7,6 +7,29 @@
 | Flop Bet Turn Check (1034) | 492 | 379 | 54 | 98 (60.1%) | 11 |
 | Flop Bet Turn Bet (504) | 56 | 231 | 99 | 106 (48.8%) | 12 |
 
+### Flop CBet
+CBet sizing between 2/7 and 3/7 (e.g. 1/3)
+| Line Frequency | Donk or Lead | Check/Check | Bet | Bet/Call | Bet/Fold | Bet/Raise |
+| --- | --- | --- | --- | --- | --- | --- |
+| Flop (1571) | x | x | 1571 | 878 | 537 (34.2%) | 156 |
+| Flop Bet (878) | 49 | 436 | 393 | 163 | 188 (47.8%) | 42 |
+| Flop Bet Turn Check (436) | 186 (42.7%) | 168 | 82 | 26 | 51 (62.2%) | 5 |
+| Flop Bet Turn Bet (163) | 17 | 60 | 86 | 40 | 39 (45.3%) | 7 |
+
+### Turn CBet
+Turn sizing between 4/7 and 6/7 (e.g. 2/3 or 3/4)
+| Line Frequency | Donk or Lead | Check/Check | Bet | Bet/Call | Bet/Fold | Bet/Raise |
+| --- | --- | --- | --- | --- | --- | --- |
+| Flop Bet (230) | x | x | 230 | 91 | 117 (50.9%) | 22 |
+| Flop Bet Turn Bet (91) | 9 | 38 | 44 | 17 | 24 (54.5%) | 3 |
+
+Turn sizing between 8/7 and 11/7 (i.e. overbet)
+| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
+| --- | --- | --- | --- | --- | --- |
+| Flop Bet (38) | x | x | 12 | 22 (57.9%) | 4 |
+| Flop Bet Turn Bet (12) | 4 | 2 | 3 | 1 (16.7%) | 2 |
+
+### River Barrelling
 River vs Double Barrel
 | Sizing | Bet/Call | Bet/Fold | Bet/Raise |
 | --- | --- | --- | --- |
@@ -18,26 +41,6 @@ River vs Double Barrel
 | (6/7, 8/7) | 15 | 17 | 1 |
 | (8/7, 11/7) | 2 | 5 | 1 |
 | (11/7, ) | 1 | 3 | 0 |
-
-CBet sizing between 2/7 and 3/7 (e.g. 1/3)
-| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
-| --- | --- | --- | --- | --- | --- |
-| Flop (1419) | x | x | 812 | 467 (32.9%) | 140 |
-| Flop Bet (812) | 46 | 403 | 152 | 171 (47.1%) | 40 |
-| Flop Bet Turn Check (403) | 172 (42.7%) | 159 | 21 | 46 (63.9%) | 5 |
-| Flop Bet Turn Bet (152) | 14 | 56 | 39 | 36 (43.9%) | 7 |
-
-Turn sizing between 4/7 and 6/7 (e.g. 2/3 or 3/4)
-| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
-| --- | --- | --- | --- | --- | --- |
-| Flop Bet (212) | x | x | 85 | 106 (50.0%) | 21 |
-| Flop Bet Turn Bet (85) | 8 | 36 | 16 | 22 (53.7%) | 3 |
-
-Turn sizing between 8/7 and 11/7 (i.e. overbet)
-| Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
-| --- | --- | --- | --- | --- | --- |
-| Flop Bet (32) | x | x | 10 | 18 (56.3%) | 4 |
-| Flop Bet Turn Bet (10) | 3 | 1 | 3 | 1 (16.7%) | 2 |
 
 # 3Bet Pots
 | Line Frequency | Donk or Lead | Check/Check | Bet/Call | Bet/Fold | Bet/Raise |
