@@ -6,6 +6,7 @@ When opening, we employ a raise/fold strategy from all positions. While it is ok
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
 | GTOWizard* (2.5x) | 17.8% | 21.8% | 29.0% | 41.6% | 43.6% | 
 | [AlvinTeachesPoker](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
+| Suggested | 20% | 24% | 29% | 42% | 45% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | 52.04% | 
 
 *The GTOWizard solves we look at generally have the following parameters:
