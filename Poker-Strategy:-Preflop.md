@@ -6,15 +6,14 @@ For our sample ranges, we will be opening to 2.2x from every position except the
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
 | [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
-| GTOWizard* (2.5x) | 17.8% | 21.8% | 29.0% | 41.6% | 43.6% | 
+| GTOWizard* | 19.7% | 24.2% | 29.5% | 41.6% | 43.7% | 
 | [AlvinTeachesPoker](https://www.youtube.com/watch?v=uo1UzkmBMvw&list=PLGgzTB3h9N5xn7q3_EUkQ6Iq8qUp5H__p&t=981s) | 19% | 24% | 28% | 54% | 50% | 
-| Suggested | 20% | 24% | 29% | 42% | 45% | 
 | Sample Ranges | 18.85% | 22.93% | 29.41% | 52.04% | 52.04% | 
 
 *The GTOWizard solves we look at generally have the following parameters:
 - 100BB deep (simple solutions)
 - PokerStars 50NL rake structure (6BB Cap)
-- 2.5x open size
+- GTO open sizes (2x, 2x, 2.3x, 2.5x, 3x)
 - Smaller 3Bet sizing
 
 Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot (5% on any pot under 800BB) and the max rake for 25 and 50 NL is 8BB per pot (5% on any pot under 160BB), which is notably higher than the 50NL rake on PokerStars used for the GTOWizard solves.
