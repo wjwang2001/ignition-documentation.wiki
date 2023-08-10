@@ -1,5 +1,7 @@
 # Opening Ranges
-When opening, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we still opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down from EP and sizing up from LP. However, it is also fine to just use a raise size of 2.5x for every position except the SB where we are always opening to 3x given that we are OOP to the BB.
+When opening, we employ a raise/fold strategy from all positions. While it is okay to have a limping strategy from SB according to GTO, we still opt for a raise/fold strategy from the SB due to the presence of high rake in addition to ease of implementation. According to GTO, we should be sizing down from EP and sizing up from LP. Sizing down from EP allows us to steal more cheaply, minimize the size of OOP pots when we get cold called, and save money when we fold to 3bets.
+
+For our sample ranges, we will be opening to 2.2x from every position except the BU where we raise to 2.5x, and the SB where we raise to 3x.
 
 | GTO Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
@@ -11,11 +13,11 @@ When opening, we employ a raise/fold strategy from all positions. While it is ok
 
 *The GTOWizard solves we look at generally have the following parameters:
 - 100BB deep (simple solutions)
-- PokerStars 50NL rake structure
+- PokerStars 50NL rake structure (6BB Cap)
 - 2.5x open size
 - Smaller 3Bet sizing
 
-Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot (5% on any pot under 800BB) and the max rake for 25 and 50 NL is 8BB per pot (5% on any pot under 160BB), which is still higher than the 50NL rake on PokerStars used for the GTOWizard solves.
+Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot (5% on any pot under 800BB) and the max rake for 25 and 50 NL is 8BB per pot (5% on any pot under 160BB), which is notably higher than the 50NL rake on PokerStars used for the GTOWizard solves.
 
 ## Sample Ranges
 | Lojack | Hijack | Cutoff | Button |  
@@ -23,9 +25,10 @@ Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_BU.png" width="200"> |
 
 # Facing Opens
-When facing opens, we employ a 3Bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+When facing opens, we employ a 3bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
 
-Here are the opening ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.
+Here are the opening ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x. Note that against larger open sizes, we should play a 3bet/fold strategy from the BB as well.
+
 The population tends to raise their premiums about 85-90% of the time, so we can inflate the RFI range by a factor of around 1.1 - 1.2. The population has a wider range from EP, whereas from late positions and the SB, they are not stealing enough.
 
 | Population Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
@@ -38,7 +41,7 @@ The population tends to raise their premiums about 85-90% of the time, so we can
 
 
 ## Defending OOP
-Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges.
+Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges. 
 
 | Facing Opens OOP (vs 2.5x) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
