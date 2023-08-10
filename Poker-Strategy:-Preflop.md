@@ -14,7 +14,7 @@ For our sample ranges, we will be opening to 2.2x from every position except the
 - 100BB deep (simple solutions)
 - PokerStars 50NL rake structure (6BB Cap)
 - GTO open sizes (2x, 2x, 2.3x, 2.5x, 3x)
-- Smaller 3Bet sizing
+- Smaller 3bet sizing (as opponents generally don't size up enough)
 
 Keep in mind that [Ignition rake](https://www.ignitioncasino.eu/poker/poker-rake) is 5% up to $2.00 for 25NL and under (and a cap of $4.00 for 50-200 NL). This means that the max rake for 5NL is an absurd 40BB per pot (5% on any pot under 800BB) and the max rake for 25 and 50 NL is 8BB per pot (5% on any pot under 160BB), which is notably higher than the 50NL rake on PokerStars used for the GTOWizard solves.
 
