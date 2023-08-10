@@ -24,29 +24,32 @@ According to GTO, we should be sizing down from EP and sizing up from LP. Sizing
 | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_LJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_HJ.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_CO.png" width="200"> | <img src="https://github.com/wjwang2001/ignition-documentation/blob/main/Images/Sample_Ranges/RFI_BU.png" width="200"> |
 
 # Facing Opens
-When facing opens, we employ a 3bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation.
+When facing opens, we employ a 3bet/fold strategy except when defending the BB. While it is fine to call IP from the BU according to GTO, we play a 3Bet/fold strategy from the BU due to the presence of high rake in addition to ease of implementation. However, even in the BB, we should play a 3bet/fold strategy as well if the open size is large (i.e. 4BB+) as we are disincentivized to call with high rake.
 
-Here are the opening ranges for the 5NL population in comparison to GTO. Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x. Note that against larger open sizes, we should play a 3bet/fold strategy from the BB as well.
-
-The population tends to raise their premiums about 85-90% of the time, so we can inflate the RFI range by a factor of around 1.1 - 1.2. The population has a wider range from EP, whereas from late positions and the SB, they are not stealing enough.
-
+Here are the opening ranges for the 5NL population from our sample data. 
 | Population Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
 | --- | --- | --- | --- | --- | --- |
 | Population Ranges (VPIP) | 20.22% | 22.46% | 27.08% | 35.91% | 41.43% | 
 | Population Ranges (RFI) | 15.97% | 18.11% | 22.87% | 31.22% | 31.41% | 
-| Population RFI (15% Inflation) | 18.37% | 20.83% | 26.30% | 35.90% | 36.12% | 
-| [GTO Solve](https://forumserver.twoplustwo.com/15/poker-theory-amp-gto/quot-solved-quot-ranges-3bb-open-1801380/) (3x) | 16.2% | 20.2% | 26.6% | 39.2% | 44.3% | 
-| GTOWizard (2.5x) | 17.8% | 21.8% | 29.0% | 41.6% | 43.6% | 
 
+The population tends to raise their premiums about 85-90% of the time, so we can inflate the RFI range by a factor of around 1.1 - 1.2.
+
+| Population Opening Ranges | Lojack | Hijack | Cutoff | Button | Small Blind | 
+| --- | --- | --- | --- | --- | --- |
+| Population RFI (15% Inflation) | 18.4% | 20.8% | 26.3% | 35.9% | 36.1% | 
+| GTOWizard (3x) | 15.9% | 20.0% | 25.7% | 37.4% | 43.9% | 
+| GTOWizard (2.5x) | 17.9% | 21.9% | 27.9% | 39.9% | 43.9% |  
+
+Note that the most common open size among the population is 3x rather than a smaller sizing like 2.5x.  In comparison to GTO, the population's range is more static, raising too much from EP and not stealing enough from late positions and SB.
 
 ## Defending OOP
-Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with decent strength ranges. 
+Recall that the more callers there are, the tighter our ranges should be (don't fall for the concept of being "priced in") as you have to consider your equity against multiple people with ranges that are decently strong. 
 
-| Facing Opens OOP (vs 2.5x) | Lojack | Hijack | Cutoff | Button | 
+| Facing Opens OOP (vs 3x) | Lojack | Hijack | Cutoff | Button | 
 | --- | --- | --- | --- | --- |
-| BB Call (GTOWizard) | 18.3% | 19.4% | 21.2% | 24.1% |
-| BB 3Bet (GTOWizard) | 5.9% | 7.6% | 9.9% | 14.2% |
-| SB 3Bet (GTOWizard) | 7.4% | 8.9% | 11.3% | 15.5% |
+| BB Call (GTOWizard) | 12.3% | 13.0% | 14.2% | 16.9% |
+| BB 3Bet (GTOWizard) | 5.6% | 7.1% | 9.4% | 13.3% |
+| SB 3Bet (GTOWizard) | 6.6% | 8.2% | 10.2% | 14.3% |
 
 
 ### Sample Ranges
